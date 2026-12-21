@@ -1,0 +1,31 @@
+* text=auto
+
+# Source and configuration use LF in the repository.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.cs text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+
+# Unity serialized text assets stay diffable.
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.meta text eol=lf
+*.controller text eol=lf
+*.anim text eol=lf
+
+# Binary assets are never line-normalized.
+*.onnx binary
+*.pt binary
+*.demo binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary

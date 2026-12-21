@@ -1,0 +1,19 @@
+{
+  "demo_episodes": 55,
+  "demo_steps": 660,
+  "train_steps": 200000,
+  "final_reward": 1.0,
+  "final_episode_length": 9.0,
+  "reward_10k": -0.14595,
+  "reward_40k": -0.76126,
+  "reward_50k": 0.34218,
+  "reward_60k": 1.0,
+  "bc_loss_5k": 1.21009,
+  "bc_loss_40k": 0.07063,
+  "policy_loss_final": 0.10155,
+  "value_loss_final": 0.0,
+  "eval_episodes": 100,
+  "eval_wins": 100,
+  "eval_win_rate": 1.0,
+  "eval_avg_turns": 4.0
+}

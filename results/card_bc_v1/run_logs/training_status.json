@@ -1,0 +1,65 @@
+{
+    "CardBattle": {
+        "checkpoints": [
+            {
+                "steps": 169998,
+                "file_path": "results\\card_bc_v1\\CardBattle\\CardBattle-169998.onnx",
+                "reward": 1.0,
+                "creation_time": 1797847708.8105044,
+                "auxillary_file_paths": [
+                    "results\\card_bc_v1\\CardBattle\\CardBattle-169998.pt"
+                ]
+            },
+            {
+                "steps": 179990,
+                "file_path": "results\\card_bc_v1\\CardBattle\\CardBattle-179990.onnx",
+                "reward": 1.0,
+                "creation_time": 1797847759.4854612,
+                "auxillary_file_paths": [
+                    "results\\card_bc_v1\\CardBattle\\CardBattle-179990.pt"
+                ]
+            },
+            {
+                "steps": 189990,
+                "file_path": "results\\card_bc_v1\\CardBattle\\CardBattle-189990.onnx",
+                "reward": 1.0,
+                "creation_time": 1797847810.7703984,
+                "auxillary_file_paths": [
+                    "results\\card_bc_v1\\CardBattle\\CardBattle-189990.pt"
+                ]
+            },
+            {
+                "steps": 199990,
+                "file_path": "results\\card_bc_v1\\CardBattle\\CardBattle-199990.onnx",
+                "reward": 1.0,
+                "creation_time": 1797847860.7459185,
+                "auxillary_file_paths": [
+                    "results\\card_bc_v1\\CardBattle\\CardBattle-199990.pt"
+                ]
+            },
+            {
+                "steps": 200010,
+                "file_path": "results\\card_bc_v1\\CardBattle\\CardBattle-200010.onnx",
+                "reward": 1.0,
+                "creation_time": 1797847860.903269,
+                "auxillary_file_paths": [
+                    "results\\card_bc_v1\\CardBattle\\CardBattle-200010.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 200010,
+            "file_path": "results\\card_bc_v1\\CardBattle.onnx",
+            "reward": 1.0,
+            "creation_time": 1797847860.903269,
+            "auxillary_file_paths": [
+                "results\\card_bc_v1\\CardBattle\\CardBattle-200010.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.5.1+cu124"
+    }
+}

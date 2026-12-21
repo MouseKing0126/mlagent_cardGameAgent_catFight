@@ -1,0 +1,52 @@
+# Unity generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/[Mm][Ll]-[Aa]gents/
+/[Aa]ssets/[Mm][Ll]-[Aa]gents.meta
+/[Aa]ssets/[Rr]esources/[Pp]erformanceTestRun*
+sysinfo.txt
+*.stackdump
+
+# IDE / generated project files
+.vs/
+.idea/
+.vscode/
+.consulo/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Python and OS files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local-only course report, private report generator, and machine-path runtime logs
+/猫咪格斗卡牌BC作业报告.docx
+/generate_report.py
+/requirements-report.txt
+/results/**/run_logs/Player-*.log
